@@ -14,7 +14,7 @@ export default function Logo({ light = false }: { light?: boolean }) {
       />
 
       <span
-        className={`hidden text-sm font-medium tracking-wide transition-colors md:block ${
+        className={`hidden text-sm font-medium tracking-wide whitespace-nowrap transition-colors md:block ${
           light ? "text-white" : "text-neutral-900"
         }`}
       >

@@ -67,7 +67,7 @@ export default function Header() {
 
       <div className="relative mx-auto flex h-20 max-w-7xl items-center justify-between px-4 md:px-6">
         <div className="flex items-center gap-3">
-          <div className="block md:hidden">
+          <div className="block lg:hidden">
             <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}
@@ -85,7 +85,7 @@ export default function Header() {
           <Logo light={transparent} />
         </div>
 
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <MainNav light={transparent} />
         </div>
 
@@ -123,12 +123,12 @@ export default function Header() {
         <>
           <button
             type="button"
-            className="fixed inset-0 z-40 bg-black/30 md:hidden"
+            className="fixed inset-0 z-40 bg-black/30 lg:hidden"
             onClick={() => setIsOpen(false)}
             aria-label="Fechar menu"
           />
 
-          <div className="fixed left-0 top-20 z-50 h-[calc(100vh-5rem)] w-[82%] max-w-sm border-r border-[#e9dfd3] bg-[#f7f2ec] p-6 shadow-xl md:hidden">
+          <div className="fixed left-0 top-20 z-50 h-[calc(100vh-5rem)] w-[82%] max-w-sm border-r border-[#e9dfd3] bg-[#f7f2ec] p-6 shadow-xl lg:hidden">
             <nav className="flex flex-col gap-1">
               {mobileLinks.map((link) => (
                 <Link
