@@ -7,6 +7,7 @@ import { getProductByHandle, getProducts } from "@/lib/sanity";
 import { metadataDaPagina } from "@/lib/seo";
 import ProductDetails from "@/components/product/product-details";
 import RelatedProducts from "@/components/product/related-products";
+import FichaDaPeca from "@/components/seo/ficha-da-peca";
 
 type ProductPageProps = {
   params: Promise<{
@@ -49,6 +50,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
   return (
     <section className="bg-[#f7f2ec] py-10 md:py-14">
+      <FichaDaPeca product={product} />
       <div className="mx-auto max-w-7xl px-4">
         <Link
           href="/produtos"
