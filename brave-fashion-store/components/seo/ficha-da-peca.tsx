@@ -16,7 +16,8 @@ import { SHIPPING, stockTotal, temVariantes } from "@/lib/shop";
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://bravefashionbypaulavalente.com";
 
-function disponibilidade(product: Product) {
+/** Também usada no feed do Google Merchant Center (app/feed/google.xml). */
+export function disponibilidade(product: Product) {
   const variantes = product.variantes ?? [];
   const esgotada = temVariantes(variantes) && stockTotal(variantes) <= 0;
 
